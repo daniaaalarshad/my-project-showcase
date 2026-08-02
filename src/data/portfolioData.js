@@ -53,7 +53,17 @@ export const skills = [
 export const projects = [
   {
     id: "1",
-    title: "Home Cleaner Finder (BUILT WITH REPLIT AI)",
+    title: "DriveNow",
+    description: "Rent a car in Lalamusa",
+    longDescription: "Rent a car in Lalamusa",
+    image: "/drivenow-home-hero.png",
+    techStack: ["Laravel", "Inertia/React", "TailwindCSS"],
+    githubUrl: "https://github.com/daniaaalarshad/drive-now",
+    // liveUrl: "https://example-store.com",
+  },
+  {
+    id: "2",
+    title: "Home Cleaner Finder (ONLY DESIGN - BUILT WITH REPLIT AI)",
     description: "Find a cleaner to clean your space",
     longDescription: "Find a cleaner to clean your space",
     image: "https://images.unsplash.com/photo-1721620780493-e905708eba0b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -62,18 +72,16 @@ export const projects = [
     ],
     githubUrl: "https://github.com/daniaaalarshad/Home-Cleaner-Finder",
     // liveUrl: "https://example-store.com",
-    featured: true,
   },
   {
-    id: "2",
-    title: "Xplore Food (BUILT WITH REPLIT AI)",
+    id: "3",
+    title: "Xplore Food (ONLY DESIGN - BUILT WITH REPLIT AI)",
     description: "Explore the food places in your city",
     longDescription: "Explore the food places in your city",
     image: "../hero-food-bg.png",
     techStack: ["Next.js", "Express.js", "Tailwind CSS", "PostgreSQL with Drizzle ORM", "Node.js"],
     githubUrl: "https://github.com/daniaaalarshad/Xplore-Food",
     // liveUrl: "https://example-store.com",
-    featured: true,
   },
 ];
 

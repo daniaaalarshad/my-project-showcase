@@ -13,28 +13,25 @@ const ProjectCard = ({ project }) => {
           alt={project.title}
           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
-        {project.featured && (
-          <Badge className="absolute top-4 right-4 bg-gradient-primary text-primary-foreground">
-            Featured
-          </Badge>
-        )}
         {/* Overlay on Hover */}
         <div className="absolute inset-0 bg-background/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
-          <Button
-            asChild
-            size="icon"
-            variant="outline"
-            className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
-          >
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View GitHub Repository"
+          {project.githubUrl && (
+            <Button
+              asChild
+              size="icon"
+              variant="outline"
+              className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
             >
-              <Github size={20} />
-            </a>
-          </Button>
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View GitHub Repository"
+              >
+                <Github size={20} />
+              </a>
+            </Button>
+          )}
           {project.liveUrl && (
             <Button
               asChild
