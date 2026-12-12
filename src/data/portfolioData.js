@@ -1,5 +1,5 @@
 export const personalInfo = {
-  name: "M Danial Arshad",
+  name: "Muhammad Danial Arshad",
   title: "Full Stack Developer",
   tagline: "An enthusiastic programmer loving web development and many other technologies.",
   bio: `
@@ -12,7 +12,7 @@ export const personalInfo = {
 
   email: "danialarshad231@gmail.com",
   location: "Oslo, Norway",
-  avatarUrl: "danial.jpg",
+  avatarUrl: "/danial.jpg",
 };
 
 export const socialLinks = [
@@ -53,17 +53,19 @@ export const skills = [
 export const projects = [
   {
     id: "1",
+    slug: "drivenow",
     title: "DriveNow",
     description: "Rent a car in Lalamusa",
     longDescription: "Rent a car in Lalamusa",
     image: "/drivenow-home-hero.png",
-    techStack: ["Laravel", "Inertia/React", "TailwindCSS"],
+    techStack: ["Laravel", "React 19 + Inertia", "TailwindCSS", "Vite + laravel-vite-plugin", "SQLite", "PHPUnit"],
     githubUrl: "https://github.com/daniaaalarshad/drive-now",
     // liveUrl: "https://example-store.com",
   },
   {
     id: "2",
-    title: "Home Cleaner Finder (ONLY DESIGN - BUILT WITH REPLIT AI)",
+    slug: "home-cleaner-finder",
+    title: "Home Cleaner Finder",
     description: "Find a cleaner to clean your space",
     longDescription: "Find a cleaner to clean your space",
     image: "https://images.unsplash.com/photo-1721620780493-e905708eba0b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -75,20 +77,43 @@ export const projects = [
   },
   {
     id: "3",
-    title: "Xplore Food (ONLY DESIGN - BUILT WITH REPLIT AI)",
+    slug: "xplore-food",
+    title: "Xplore Food",
     description: "Explore the food places in your city",
     longDescription: "Explore the food places in your city",
-    image: "../hero-food-bg.png",
+    image: "/hero-food-bg.png",
     techStack: ["Next.js", "Express.js", "Tailwind CSS", "PostgreSQL with Drizzle ORM", "Node.js"],
     githubUrl: "https://github.com/daniaaalarshad/Xplore-Food",
     // liveUrl: "https://example-store.com",
   },
 ];
 
+// Experience timeline shown on the About page (newest first).
+// TODO: add company names and exact dates.
+export const experience = [
+  {
+    period: "Now",
+    role: "Open to new opportunities",
+    place: "Oslo, Norway",
+    text: "Looking for a full-stack role where I can keep learning and contribute to meaningful products.",
+  },
+  {
+    period: "~15 months",
+    role: "Laravel Developer",
+    place: "Norway",
+    text: "Built features with the Laravel framework, strengthening my understanding of modern PHP and web architecture.",
+  },
+  {
+    period: "5 years",
+    role: "Full Stack Developer",
+    place: "Norway",
+    text: "Worked across the stack with PHP and the Eloquent ORM on the backend and Vue.js on the frontend.",
+  },
+];
+
 export const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "Projects", to: "/projects" },
+  { label: "Contact", to: "/contact" },
 ];
