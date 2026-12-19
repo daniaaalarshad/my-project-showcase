@@ -103,7 +103,7 @@ export const projects = [
     title: "D-POS",
     description: "Point of sale and payment collection system",
     longDescription: "A point of sale system where each business gets its own workspace to manage products, categories and suppliers, record sales, and keep stock up to date.",
-    image: "/d-pos-login.png",
+    image: "/d-pos-home.png",
     techStack: ["React 19", "Vite", "React Router", "Node.js", "Express.js", "PostgreSQL"],
     githubUrl: "https://github.com/daniaaalarshad/react-pos",
     liveUrl: "https://react-pos-l5f7.onrender.com/",
