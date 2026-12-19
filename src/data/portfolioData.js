@@ -86,6 +86,28 @@ export const projects = [
     githubUrl: "https://github.com/daniaaalarshad/Xplore-Food",
     // liveUrl: "https://example-store.com",
   },
+  {
+    id: "4",
+    slug: "freeutil",
+    title: "FreeUtil",
+    description: "Free online tools for files, images, units and more",
+    longDescription: "A collection of free online tools that need no install: convert DOCX and images to PDF, extract audio from video, make QR codes, and convert units and currency.",
+    image: "/freeutil-home.png",
+    techStack: ["Next.js", "React 19", "Tailwind CSS", "Puppeteer + Mammoth", "pdf-lib", "PDF.js", "FFmpeg"],
+    githubUrl: "https://github.com/daniaaalarshad/useful",
+    liveUrl: "https://www.freeutil.online",
+  },
+  {
+    id: "5",
+    slug: "d-pos",
+    title: "D-POS",
+    description: "Point of sale and payment collection system",
+    longDescription: "A point of sale system where each business gets its own workspace to manage products, categories and suppliers, record sales, and keep stock up to date.",
+    image: "/d-pos-login.png",
+    techStack: ["React 19", "Vite", "React Router", "Node.js", "Express.js", "PostgreSQL"],
+    githubUrl: "https://github.com/daniaaalarshad/react-pos",
+    liveUrl: "https://react-pos-l5f7.onrender.com/",
+  },
 ];
 
 // Experience timeline shown on the About page (newest first).
