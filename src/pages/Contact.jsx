@@ -1,7 +1,15 @@
 import { useEffect, useState } from "react";
 import emailjs from "@emailjs/browser";
 import { AnimatePresence, motion } from "motion/react";
-import { Check, Copy, Github, Linkedin, Mail, MapPin, Send } from "lucide-react";
+import {
+  Check,
+  Copy,
+  Github,
+  Linkedin,
+  Mail,
+  MapPin,
+  Send,
+} from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { personalInfo, socialLinks } from "@/data/portfolioData";
 import { EASE, Reveal } from "@/components/site/Reveal";
@@ -40,7 +48,7 @@ const Field = ({ id, label, textarea = false, ...props }) => {
         className={cn(
           "peer w-full rounded-2xl border border-white/10 bg-white/[0.03] px-5 pb-3 pt-7 text-base outline-none transition-all duration-300",
           "focus:border-primary/60 focus:bg-white/[0.05] focus:shadow-[0_0_0_4px_hsl(188_95%_55%/0.1)]",
-          textarea && "min-h-[11rem] resize-none"
+          textarea && "min-h-[11rem] resize-none",
         )}
         {...props}
       />
@@ -71,7 +79,8 @@ const Contact = () => {
     }
   };
 
-  const handleChange = (e) => setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
+  const handleChange = (e) =>
+    setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -81,7 +90,7 @@ const Contact = () => {
         "service_1so68jc",
         "template_w2kq0ip",
         { from_name: form.name, from_email: form.email, message: form.message },
-        "36lc0qWfx7VK5b_BS"
+        "MX3cXD-jz55ZxdYrJ",
       );
       setStatus("sent");
       setForm({ name: "", email: "", message: "" });
@@ -97,8 +106,14 @@ const Contact = () => {
 
   return (
     <section className="mx-auto max-w-6xl px-6 pt-36 md:pt-44">
-      <SectionHeading page eyebrow="Contact" title="Let's build something" highlight="together.">
-        Have a project in mind or just want to chat? I'm open to freelance work and full-time roles.
+      <SectionHeading
+        page
+        eyebrow="Contact"
+        title="Let's build something"
+        highlight="together."
+      >
+        Have a project in mind or just want to chat? I'm open to freelance work
+        and full-time roles.
       </SectionHeading>
 
       <div className="grid gap-10 lg:grid-cols-[2fr_3fr]">
@@ -108,9 +123,14 @@ const Contact = () => {
             <div className="glass border-gradient rounded-3xl p-6">
               <div className="mb-4 flex items-center gap-3 text-muted-foreground">
                 <Mail size={18} className="text-primary" />
-                <span className="font-mono text-xs uppercase tracking-widest">Email</span>
+                <span className="font-mono text-xs uppercase tracking-widest">
+                  Email
+                </span>
               </div>
-              <a href={`mailto:${personalInfo.email}`} className="block break-all text-lg font-medium transition-colors hover:text-primary">
+              <a
+                href={`mailto:${personalInfo.email}`}
+                className="block break-all text-lg font-medium transition-colors hover:text-primary"
+              >
                 {personalInfo.email}
               </a>
               <button
@@ -138,7 +158,9 @@ const Contact = () => {
             <div className="glass rounded-3xl p-6">
               <div className="mb-4 flex items-center gap-3 text-muted-foreground">
                 <MapPin size={18} className="text-primary" />
-                <span className="font-mono text-xs uppercase tracking-widest">Location</span>
+                <span className="font-mono text-xs uppercase tracking-widest">
+                  Location
+                </span>
               </div>
               <p className="text-lg font-medium">{personalInfo.location}</p>
               <p className="mt-1 font-mono text-sm text-muted-foreground">
@@ -183,13 +205,20 @@ const Contact = () => {
                   <motion.div
                     initial={{ scale: 0, rotate: -90 }}
                     animate={{ scale: 1, rotate: 0 }}
-                    transition={{ type: "spring", stiffness: 200, damping: 12, delay: 0.15 }}
+                    transition={{
+                      type: "spring",
+                      stiffness: 200,
+                      damping: 12,
+                      delay: 0.15,
+                    }}
                     className="mb-6 grid h-20 w-20 place-items-center rounded-full bg-gradient-primary text-primary-foreground shadow-[0_0_60px_hsl(188_95%_55%/0.5)]"
                   >
                     <Check size={36} strokeWidth={3} />
                   </motion.div>
                   <h2 className="mb-2 text-3xl font-bold">Message sent!</h2>
-                  <p className="mb-8 text-muted-foreground">Thanks for reaching out. I'll get back to you soon.</p>
+                  <p className="mb-8 text-muted-foreground">
+                    Thanks for reaching out. I'll get back to you soon.
+                  </p>
                   <CtaButton variant="ghost" onClick={() => setStatus("idle")}>
                     Send another
                   </CtaButton>
@@ -204,26 +233,55 @@ const Contact = () => {
                   className="space-y-5"
                 >
                   <div className="grid gap-5 sm:grid-cols-2">
-                    <Field id="name" label="Your name" value={form.name} onChange={handleChange} required />
-                    <Field id="email" label="Your email" type="email" value={form.email} onChange={handleChange} required />
+                    <Field
+                      id="name"
+                      label="Your name"
+                      value={form.name}
+                      onChange={handleChange}
+                      required
+                    />
+                    <Field
+                      id="email"
+                      label="Your email"
+                      type="email"
+                      value={form.email}
+                      onChange={handleChange}
+                      required
+                    />
                   </div>
-                  <Field id="message" label="Tell me about your project" textarea value={form.message} onChange={handleChange} required />
+                  <Field
+                    id="message"
+                    label="Tell me about your project"
+                    textarea
+                    value={form.message}
+                    onChange={handleChange}
+                    required
+                  />
                   <div className="flex items-center justify-between gap-4 pt-2">
-                    <p className="hidden font-mono text-xs text-muted-foreground sm:block">Usually replies within a day</p>
+                    <p className="hidden font-mono text-xs text-muted-foreground sm:block">
+                      Usually replies within a day
+                    </p>
                     <CtaButton type="submit" disabled={status === "sending"}>
                       {status === "sending" ? (
                         <>
                           Sending
                           <motion.span
                             animate={{ rotate: 360 }}
-                            transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
+                            transition={{
+                              duration: 1,
+                              repeat: Infinity,
+                              ease: "linear",
+                            }}
                             className="inline-block h-4 w-4 rounded-full border-2 border-primary-foreground/30 border-t-primary-foreground"
                           />
                         </>
                       ) : (
                         <>
                           Send message
-                          <Send size={16} className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-1" />
+                          <Send
+                            size={16}
+                            className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-1"
+                          />
                         </>
                       )}
                     </CtaButton>
